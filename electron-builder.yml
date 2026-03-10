@@ -1,0 +1,53 @@
+appId: br.org.embrapii.autodeck
+productName: AutoDeck
+copyright: "Copyright © 2026 EMBRAPII"
+
+directories:
+  output: release
+  buildResources: build
+
+files:
+  - "main.js"
+  - "preload.js"
+
+extraResources:
+  - from: "dist/frontend/"
+    to: "frontend"
+    filter:
+      - "**/*"
+  - from: "dist/backend/"
+    to: "backend"
+    filter:
+      - "**/*"
+  - from: "templates/"
+    to: "backend/templates"
+    filter:
+      - "**/*"
+  - from: "dados.xlsm"
+    to: "backend/dados.xlsm"
+  - from: "build/icon.ico"
+    to: "icon.ico"
+  - from: "tutorial.mp4"
+    to: "tutorial.mp4"
+  - from: "frontend/public/embrapii-simple.png"
+    to: "backend/frontend/public/embrapii-simple.png"
+
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+  icon: build/icon.ico
+  artifactName: "${productName}-${version}-Setup.${ext}"
+  signAndEditExecutable: false
+
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  installerIcon: build/icon.ico
+  uninstallerIcon: build/icon.ico
+  installerHeaderIcon: build/icon.ico
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: AutoDeck

@@ -1,0 +1,78 @@
+export const FORMATOS = {
+  pptx: { label: "PowerPoint", extension: "pptx", icon: "FileText" },
+  pdf:  { label: "PDF", extension: "pdf", icon: "FileText" },
+};
+
+export const APRESENTACOES = [
+  {
+    id: "geral",
+    nome: "Apresentação Geral",
+    descricao: "Visão completa com todos os indicadores",
+    formato: "pptx",
+    slides_default: [
+      "__capa__",
+      "projetos_pdi",
+      "numeros_gerais",
+      "evolucao_contratacao",
+      "recebimento_recursos",
+      "unidades_embrapii",
+      "unidades_brasil",
+      "numeros_regiao",
+      "numeros_regiao_empresas",
+      "empresas_apoiadas",
+      "caract_empresas_apoiadas",
+      "caract_projetos",
+      "caract_projetos_valor",
+      "recursos_humanos",
+      "projetos_nib",
+      "brasil_mais_produtivo",
+      "recebimento_parceiro",
+      "centros_competencia",
+      "__metadados__",
+    ],
+  },
+  {
+    id: "politicas_publicas",
+    nome: "Políticas Públicas",
+    descricao: "Recursos humanos e projetos alinhados à Nova Indústria Brasil",
+    formato: "pptx",
+    slides_default: [
+      "__capa__",
+      "recursos_humanos",
+      "projetos_nib",
+      "__metadados__",
+    ],
+  },
+  {
+    id: "recursos_financeiros",
+    nome: "Recursos Financeiros",
+    descricao: "Características de projetos por valor, recursos humanos, NIB e Brasil Mais Produtivo",
+    formato: "pptx",
+    slides_default: [
+      "__capa__",
+      "caract_projetos_valor",
+      "recursos_humanos",
+      "projetos_nib",
+      "brasil_mais_produtivo",
+      "__metadados__",
+    ],
+  },
+  {
+    id: "centros_competencia",
+    nome: "Centros de Competência",
+    descricao: "Centros de Competência Embrapii no Brasil",
+    formato: "pptx",
+    slides_default: [
+      "__capa__",
+      "centros_competencia",
+      "__metadados__",
+    ],
+  },
+  {
+    id: "relatorio_ue",
+    nome: "Ficha por UE",
+    descricao: "Ficha completa da unidade Embrapii em PDF retrato",
+    formato: "pdf",
+    slides_default: [],
+  },
+];

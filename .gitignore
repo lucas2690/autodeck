@@ -1,0 +1,20 @@
+node_modules/
+dist/
+build/
+output/apresentacoes/
+output/dados_slides/
+__pycache__/
+*.pyc
+.vite/
+release/
+
+# Arquivos temporários do Office
+~$*
+
+# Arquivos grandes / dados
+tutorial.mp4
+dados.xlsm
+
+# Misc
+*.log
+.env
